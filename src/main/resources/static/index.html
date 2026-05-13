@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 { text-align: center; }
+
+        h2 {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 8px 12px;
+            margin: 5px 5px 10px 0;
+            border: none;
+            border-radius: 4px;
+            background: #2d89ef;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1b5fbf;
+        }
+
+        #productList {
+            list-style: none;
+            padding: 0;
+        }
+
+        #productList li {
+            background: #fafafa;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #eee;
+        }
+
+        #editForm {
+            margin-top: 10px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Gestión de Productos</h1>
+
+    <!-- CREATE -->
+    <h2>Crear producto</h2>
+
+    <input type="text" id="productName" placeholder="Nombre">
+    <input type="text" id="productDescription" placeholder="Descripción">
+    <input type="number" id="productBasePrice" placeholder="Precio base">
+    <input type="number" id="productDiscount" placeholder="Descuento">
+    <input type="number" id="productStock" placeholder="Stock">
+
+    <select id="categorySelect">
+        <option value="" disabled selected>Selecciona una categoría</option>
+    </select>
+
+    <button id="createBtn">Crear</button>
+    <button id="listBtn">Listar</button>
+    <button id="clearFormBtn">Limpiar</button>
+    <!-- SEARCH -->
+    <h2>Buscar</h2>
+
+    <input type="text" id="searchName" placeholder="Buscar por nombre">
+    <select id="searchCategory"></select>
+
+    <button id="searchBtn">Buscar</button>
+
+    <button id="clearSearchBtn">Limpiar</button>
+
+    <!-- LIST -->
+    <h2>Listado</h2>
+    <ul id="productList"></ul>
+
+    <!-- EDIT -->
+    <h2 id="editTitle" style="display:none;">Editar</h2>
+
+    <div id="editForm" style="display:none;">
+        <input type="hidden" id="editId">
+
+        <input type="text" id="editName">
+        <input type="text" id="editDescription">
+        <input type="number" id="editBasePrice">
+        <input type="number" id="editDiscount">
+        <input type="number" id="editStock">
+
+        <select id="editCategorySelect"></select>
+
+        <button id="updateBtn">Actualizar</button>
+    </div>
+
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
