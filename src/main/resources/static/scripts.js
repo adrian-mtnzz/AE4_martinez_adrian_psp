@@ -119,7 +119,7 @@ function searchProducts() {
 }
 
 // ======================================================
-// RENDER SAFE (IMPORTANTE PARA TU ERROR)
+// SHOW PRODUCTS
 // ======================================================
 function renderProducts(products) {
 
